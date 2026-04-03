@@ -19,16 +19,16 @@ msgid "COMMENT_BLOCK_IS_MUTUAL"
 msgstr "Wanneer je deze gebruiker blokkeert, kunnen jullie geen commentaar meer geven op elkaars Flipnotes."
 
 msgid "CONFIRM_BLOCK"
-msgstr "Blokkeren Bevestigen"
+msgstr "Blokkeren bevestigen"
 
 msgid "CONFIRM_UNBLOCK"
-msgstr "Bevestig Deblokkeren"
+msgstr "Deblokkeren bevestigen"
 
 msgid "IF_YOU_WISH_TO_UNBLOCK"
-msgstr "Als je deze gebruiker ooit wilt deblokkeren, kan dat door in jouw Makersruimte het 'Geblokkeerde Gebruikers'-menu te openen"
+msgstr "Als je deze gebruiker ooit wilt deblokkeren, kan dat door in jouw Makersruimte het 'Geblokkeerde gebruikers'-menu te openen"
 
 msgid "LOGIN_REQUIRED"
-msgstr "Je moet ingelogd zijn om dit te kunnen doen"
+msgstr "Je moet ingelogd zijn om dit te kunnen doen."
 
 msgid "LOGIN_REQUIRED_TO_MANAGE_BLOCKS"
 msgstr "Je moet ingelogd zijn om geblokkeerde gebruikers te beheren."
@@ -43,22 +43,22 @@ msgid "RECENTLY_UNBLOCKED_ONE_DAY_THRESHOLD"
 msgstr "Je hebt deze gebruiker onlangs gedeblokkeerd. Je moet 24 uur wachten vanaf de tijd dat je deze gebruiker gedeblokkeerd hebt voordat je die weer kan blokkeren."
 
 msgid "TAP_BACK_TO_RETURN"
-msgstr "Druk op Terug om terug te gaan naar jouw Makersruimte"
+msgstr "Druk op Terug om terug te gaan naar jouw Makersruimte."
 
 msgid "UNBLOCK"
-msgstr "Deblokkeer"
+msgstr "Deblokkeren"
 
 msgid "UNBLOCK_USER"
-msgstr "Deblokkeer Gebruiker"
+msgstr "Gebruiker deblokkeren"
 
 msgid "UNBLOCK_WARNING_ONE_DAY_THRESHOLD"
-msgstr "Als je deze gebruiker deblokeert, moet je 24 uur wachten voordat je die weer kan blokkeren."
+msgstr "Als je deze gebruiker deblokkeert, moet je 24 uur wachten voordat je die weer kan blokkeren."
 
 msgid "USER_ALREADY_BLOCKED"
-msgstr "Je hebt deze gebruiker al geblokkeerd. Je kan iemand deblokkeren vanuit het instellingenmenu in jouw Makersruimte, maar je moet dan weer 24 uur wachten om deze te kunnen blokkeren"
+msgstr "Je hebt deze gebruiker al geblokkeerd. Je kan iemand deblokkeren vanuit het instellingenmenu in jouw Makersruimte, maar je moet dan weer 24 uur wachten om deze te kunnen blokkeren."
 
 msgid "USER_HAS_BEEN_BLOCKED"
-msgstr "Deze gebruiker is geblokkeerd."
+msgstr "Je hebt deze gebruiker geblokkeerd."
 
 msgid "USER_HAS_BEEN_UNBLOCKED"
 msgstr "Je hebt deze gebruiker gedeblokkeerd."

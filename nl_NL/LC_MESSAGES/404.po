@@ -4,13 +4,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 
 msgid "CANT_FIND_THAT_USER"
-msgstr "Argh! Waar zijn ze? Ik kan die gebruiker niet vinden."
+msgstr "Ach! Waar is die nou? Ik kan die gebruiker niet vinden."
 
 msgid "FLIPNOTE_NOT_FOUND"
 msgstr "Woeps! Ik kon die Flipnote niet vinden..."
 
 msgid "I_CANT_FIND_THEM"
-msgstr "Ik kan ze niet vinden!"
+msgstr "Ik kan die niet vinden!"
 
 msgid "WHERE_IS_IT"
 msgstr "Waar is het?"
